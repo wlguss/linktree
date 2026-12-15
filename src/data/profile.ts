@@ -17,7 +17,7 @@ export const profile: Profile = {
   bio: "24시간이 부족한 24살",
   image: "/profile.png",
   links: [
-    { id: "instagram", title: "Instagram", url: "https://instagram.com" },
+    { id: "instagram", title: "Instagram", url: "https://www.instagram.com/" },
     { id: "github", title: "GitHub", url: "https://github.com" },
     { id: "blog", title: "Blog", url: "https://velog.io" },
   ],
